@@ -1,5 +1,5 @@
-import {View, Text, FlatList, Button, StyleSheet  } from 'react-native';
 import { useState } from 'react';
+import { Button, FlatList, StyleSheet, Text, View } from 'react-native';
 import MenuCard from '../components/MenuCard';
 const menu = [
   {id:'1', name:'Chiken Burger', price:400, details: 'Crispy chicken with sauce'},
@@ -54,6 +54,6 @@ const styles= StyleSheet.create({
   count:{ fontSize:16, marginVertical:10},
   item:{ fontSize:18, marginBottom:8},
   empty:{ fontSize:18, color:'red'},
-  summary: { fontSize: 18, fontWeight: 'bold', marginTop: 8 },
+  summary: { fontSize: 18, fontWeight: 'bold', marginTop: 9 },
 
 });
