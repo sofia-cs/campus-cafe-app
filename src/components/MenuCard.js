@@ -1,4 +1,4 @@
-import { Text, TouchableOpacity, StyleSheet } from 'react-native';
+import { StyleSheet, Text, TouchableOpacity } from 'react-native';
 
 export default function MenuCard({ name, price, details = 'No details yet', onPress }) {
   return (
@@ -11,7 +11,7 @@ export default function MenuCard({ name, price, details = 'No details yet', onPr
 }
 
 const styles = StyleSheet.create({
-  card: { borderWidth: 1, borderColor: '#999', borderRadius: 8, padding: 12, marginBottom: 10 },
+  card: { borderWidth: 1, borderColor: '#999', borderRadius: 9, padding: 12, marginBottom: 10 },
   name: { fontSize: 18, fontWeight: 'bold' },
   price: { fontSize: 16, marginTop: 4 },
   details: { fontSize: 14, color: 'gray', marginTop: 4 },
